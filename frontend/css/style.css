@@ -1,0 +1,120 @@
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin: 40px;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #112240,
+        #134e4a
+    );
+
+    background-attachment: fixed;
+}
+
+
+h1{
+    text-align: center;
+    font-weight: 900;
+    color: #5eead4;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+
+.card{
+    background: rgba(255,255,255,0.96);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+
+#studentCount,
+#courseCount{
+    font-size: 3rem;
+    font-weight: 900;
+    color: #0f766e;
+}
+
+
+.card h3,
+.card h5{
+    color: #0f766e;
+    font-weight: 800;
+}
+
+
+.form-control{
+    border-radius: 12px;
+    border: 2px solid #cbd5e1;
+}
+
+.form-control:focus{
+    border-color: #14b8a6;
+    box-shadow: 0 0 10px rgba(20,184,166,0.25);
+}
+
+
+.btn{
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+}
+
+
+.btn-primary{
+    background: #14b8a6;
+}
+
+
+.btn-success{
+    background: #10b981;
+}
+
+
+.btn-warning{
+    background: #0891b2;
+    color: white;
+}
+
+
+.btn-danger{
+    background: #0f766e;
+}
+
+
+.btn-secondary{
+    background: #334155;
+}
+
+
+.table{
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead{
+    background: #14b8a6;
+    color: white;
+}
+
+.table tbody tr:hover{
+    background: #f0fdfa;
+}
+
+
+.alert{
+    border-radius: 12px;
+}
+
+
+footer{
+    color: #cbd5e1;
+    font-weight: 600;
+}
